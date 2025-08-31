@@ -1,0 +1,3 @@
+# Mart-120
+Gui Vs Cli
+Gui uses visual elements like icons or buttons that you select with a mouse, while Cli uses text commands and a Keyboard. Gui is easier to use, but it has higher resource consumption and limited scripting and automation capabilities. Cli, on the other hand, has a steeper learning curve, but it can be powerful in the hands of experts, especially since it has lower resource consumption and it is higher suited for scripting and automation.
